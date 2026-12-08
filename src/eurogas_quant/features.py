@@ -86,8 +86,7 @@ def extract_demand_features(rows: Sequence[WeatherPowerRow]) -> list[list[float]
         hdd_18, cold_5, freeze_0, cdd_22 = heating_cooling_splines(eff_t)
         residual_load_gw = max(
             0.0,
-            (row.power_load_mw - row.wind_gen_mw - row.solar_gen_mw - row.nuclear_gen_mw)
-            / 1000.0,
+            (row.power_load_mw - row.wind_gen_mw - row.solar_gen_mw - row.nuclear_gen_mw) / 1000.0,
         )
         doy = row.gas_day.timetuple().tm_yday
         angle = 2.0 * math.pi * doy / 365.25
