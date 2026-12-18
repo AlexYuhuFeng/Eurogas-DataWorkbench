@@ -12,7 +12,7 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from datetime import date
 
-from eurogas_workbench.features import WeatherPowerRow, extract_demand_features
+from eurogas_data_workbench.features import WeatherPowerRow, extract_demand_features
 
 
 @dataclass(frozen=True)

@@ -8,7 +8,7 @@ from typing import Any
 
 import httpx
 
-from eurogas_workbench.demand_model import DemandForecastPoint
+from eurogas_data_workbench.demand_model import DemandForecastPoint
 
 
 class CoreForecastClient:
