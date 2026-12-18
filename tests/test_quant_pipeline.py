@@ -7,7 +7,7 @@ from datetime import UTC, date, datetime, timedelta
 import httpx
 import pytest
 
-from eurogas_workbench import (
+from eurogas_data_workbench import (
     CoreForecastClient,
     SplineQuantileDemandModel,
     WeatherPowerRow,
