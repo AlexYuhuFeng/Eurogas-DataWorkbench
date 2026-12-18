@@ -1,4 +1,4 @@
-# EurogasQuant
+# Eurogas Data Workbench
 
 Decoupled European natural gas time-series modeling, probabilistic forecasting, and quantitative research workbench for **EurogasNexus Core**.
 
@@ -8,7 +8,7 @@ Decoupled European natural gas time-series modeling, probabilistic forecasting, 
 EurogasNexus Core (Bi-Temporal Data & Risk Platform)
    │  GET  /api/research/datasets/{snapshot_id}/download?format=parquet|csv
    ▼
-EurogasQuant (This Repository)
+Eurogas Data Workbench (This Repository)
    • Composite Weather Variable (CWV) & thermal inertia features
    • Nonlinear heating/cooling splines + wind/solar residual power load
    • Heteroscedastic quantile forecasting (P10 / P50 / P90) & LightGBM/CatBoost hooks

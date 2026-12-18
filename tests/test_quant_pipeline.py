@@ -1,4 +1,4 @@
-"""End-to-end tests for EurogasQuant features, probabilistic scoring, demand model & Core client."""
+"""End-to-end tests: workbench features, probabilistic scoring, demand model and Core client."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ from datetime import UTC, date, datetime, timedelta
 import httpx
 import pytest
 
-from eurogas_quant import (
+from eurogas_workbench import (
     CoreForecastClient,
     SplineQuantileDemandModel,
     WeatherPowerRow,

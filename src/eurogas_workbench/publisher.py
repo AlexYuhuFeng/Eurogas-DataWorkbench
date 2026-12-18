@@ -1,4 +1,4 @@
-"""HTTP bridge between EurogasQuant and EurogasNexus Core (Dataset Download + Forecast Publish)."""
+"""HTTP bridge between the Data Workbench and EurogasNexus Core: dataset download, forecast push."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from typing import Any
 
 import httpx
 
-from eurogas_quant.demand_model import DemandForecastPoint
+from eurogas_workbench.demand_model import DemandForecastPoint
 
 
 class CoreForecastClient:
@@ -56,7 +56,7 @@ class CoreForecastClient:
         model_version: str,
         forecasts: Sequence[DemandForecastPoint],
         issued_at_utc: datetime | None = None,
-        model_provider: str = "eurogas-quant",
+        model_provider: str = "eurogas-data-workbench",
         dataset_snapshot_id: str | None = None,
         metrics: dict[str, Any] | None = None,
     ) -> dict[str, Any]:

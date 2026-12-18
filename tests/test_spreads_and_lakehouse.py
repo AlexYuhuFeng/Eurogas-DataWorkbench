@@ -8,12 +8,12 @@ from datetime import UTC, datetime
 import httpx
 import pytest
 
-from eurogas_quant.lakehouse import (
+from eurogas_workbench.lakehouse import (
     CoreDatasetLakehouse,
     select_horizon_vintage,
     verify_content_sha256,
 )
-from eurogas_quant.spreads import (
+from eurogas_workbench.spreads import (
     SpreadLegSpec,
     dynamic_bid_ask_cost,
     estimate_ar1_half_life,
